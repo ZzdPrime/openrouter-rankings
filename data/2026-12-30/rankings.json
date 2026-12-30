@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "source_url": "https://openrouter.ai/rankings",
+    "fetched_at": "2026-12-30T13:12:58.761025+00:00",
+    "counts": {
+      "models": 0,
+      "categories_programming": 0,
+      "languages_english": 0,
+      "programming_python": 0,
+      "context_length": 0,
+      "tool_calls": 0,
+      "images": 0,
+      "market_share": 0,
+      "benchmarks": 0,
+      "fastest": 0,
+      "apps": 0
+    }
+  },
+  "models": [],
+  "categories_programming": [],
+  "languages_english": [],
+  "programming_python": [],
+  "context_length": [],
+  "tool_calls": [],
+  "images": [],
+  "market_share": [],
+  "benchmarks": [],
+  "fastest": [],
+  "apps": []
+}
